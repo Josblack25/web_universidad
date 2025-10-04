@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@import './components/Navbar/Navbar.module.css';
+@import './components/Hero/Hero.module.css';
+@import './components/programs/Programs.moduel.css';
+@import './components/Hooks/Title/title.module.css';
+@import './components/About/about.module.css';
+@import './components/Campus/campus.module.css';
+@import './components/Hooks/Button/button.module.css';
+@import './components/Testimonials/testimonials.module.css';
+@import './components/Contact/contac.module.css';
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+
+}
+
+/* containers */
+
+.containers {
+
+    padding-left: 10%;
+    padding-right: 10%;
+
+}
+

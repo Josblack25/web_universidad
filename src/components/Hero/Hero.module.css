@@ -1,0 +1,16 @@
+.hero {
+
+    width: 100%;
+    min-height: 100vh;
+
+
+    background: linear-gradient(rgba(8,0,58, 0.7), rgba(8,0,58, 0.7)), url('../../assets/img-campus/estudiantes2.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #fff
+}
+
+p {
+    margin: 10px auto 20px;
+    line-height: 1.4;
+}

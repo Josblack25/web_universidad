@@ -1,0 +1,108 @@
+.btn img {
+
+  width: 40px;
+  height: auto;
+  margin-left: 10px;
+
+}
+
+.btn-light {
+  background-color: #eee;
+  color: #333;
+}
+
+.btn-dark {
+  background-color: #212ea0;
+  color: #fff;
+}
+
+/* boton variable */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+/* 🌈 Variantes */
+.btn--primary {
+  background-color: #212ea0;
+  color: #fff;
+  box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.2);
+}
+
+.btn--ghost {
+  background-color: transparent;
+  color: #212ea0;
+  box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.2);
+}
+
+.btn--outline {
+  background-color: transparent;
+  color: #f8f8f8;
+  border: 2px solid #eeeef0;
+  box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.2);
+}
+
+/* 📐 Tamaños */
+.btn--sm {
+  font-size: 14px;
+  padding: 8px 16px;
+}
+
+.btn--md {
+  font-size: 16px;
+  padding: 12px 24px;
+}
+
+.btn--lg {
+  font-size: 18px;
+  padding: 16px 32px;
+}
+
+/* 💫 Hover animado */
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* 🖼 Ícono opcional */
+.btn img {
+  width: 24px;
+  height: auto;
+}
+
+/* prev and next buttons */
+
+
+
+.next-button {
+
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+
+  padding: 15px;
+  width: 100px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.prev-button {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  padding: 15px;
+  width: 100px;
+  border-radius: 50%;
+  cursor: pointer;
+}
